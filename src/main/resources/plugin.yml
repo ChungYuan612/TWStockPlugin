@@ -1,0 +1,8 @@
+name: StockPlugin
+version: '1.0'
+main: me.cyperion.stockPlugin.StockPlugin
+api-version: '26.1'
+commands:
+    stock:
+        description: 股票相關指令
+        aliases: [stk]

@@ -1,0 +1,12 @@
+me\cyperion\stockPlugin\Display\ScreenConfig.class
+me\cyperion\stockPlugin\StockManager.class
+me\cyperion\stockPlugin\NoOpDisplayUpdater.class
+me\cyperion\stockPlugin\Model\StockData.class
+me\cyperion\stockPlugin\DisplayUpdater.class
+me\cyperion\stockPlugin\Display\TextDisplayUpdater$ScreenEntities.class
+me\cyperion\stockPlugin\Display\ScreenFacing.class
+me\cyperion\stockPlugin\Display\TextDisplayUpdater.class
+me\cyperion\stockPlugin\StockFetcher.class
+me\cyperion\stockPlugin\StockPlugin.class
+me\cyperion\stockPlugin\Command\StockCommand.class
+me\cyperion\stockPlugin\Display\TextDisplayUpdater$PanelBounds.class
